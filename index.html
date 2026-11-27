@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+      name="description"
+      content="Послуги репетитора з математики Іллі Буцького для учнів 7–11 класів.">
+    <title>Репетитор з математики — Ілля Буцький</title>
+    <link rel="icon" href="img/logo.svg">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+
+  <body>
+    <header>
+      <div class="container header-content">
+        <a class="logo" href="#home">
+          <img src="img/logo.svg" alt="" width="40" height="40">
+          <span>MathLab</span>
+        </a>
+
+        <nav>
+          <a href="#home">Головна</a>
+          <a href="#about">Про мене</a>
+          <a href="#lessons">Заняття</a>
+          <a href="#contact">Контакти</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Секція 1: головна -->
+      <section class="hero" id="home">
+        <div class="container hero-content">
+          <div>
+            <p class="label">Репетитор з математики</p>
+            <h1>Математика може бути зрозумілою</h1>
+            <p>
+              Допомагаю учням 7–11 класів покращити оцінки та підготуватися до НМТ.
+            </p>
+            <a class="button" href="#contact">Записатися на урок</a>
+          </div>
+
+          <img
+            class="hero-image"
+            src="img/tutor.webp"
+            alt="Репетитор пояснює математику"
+            width="1280"
+            height="960">
+        </div>
+      </section>
+
+      <!-- Секція 2: про репетитора -->
+      <section id="about">
+        <div class="container">
+          <h2>Про мене</h2>
+          <div class="about-content">
+            <div>
+              <h3>Вітаю! Я Ілля Буцький</h3>
+              <p>
+                Я допомагаю школярам зрозуміти алгебру та геометрію. На заняттях
+                пояснюю матеріал простими словами й приділяю багато часу практиці.
+              </p>
+              <p>
+                Для кожного учня складаю окремий план навчання залежно від його рівня
+                знань і поставленої мети.
+              </p>
+            </div>
+
+            <ul class="advantages">
+              <li><strong>Індивідуальний підхід</strong><br>Власна програма для кожного учня</li>
+              <li><strong>Багато практики</strong><br>Розв’язуємо задачі на кожному уроці</li>
+              <li><strong>Контроль прогресу</strong><br>Регулярно перевіряємо результати</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Секція 3: види занять -->
+      <section class="lessons" id="lessons">
+        <div class="container">
+          <h2>Види занять</h2>
+
+          <div class="cards">
+            <article class="card">
+              <h3>Шкільна програма</h3>
+              <p>Пояснення тем з алгебри та геометрії для учнів 7–9 класів.</p>
+              <strong>350 ₴ / урок</strong>
+            </article>
+
+            <article class="card">
+              <h3>Підготовка до НМТ</h3>
+              <p>Повторення всіх тем, тренувальні тести та робота над помилками.</p>
+              <strong>450 ₴ / урок</strong>
+            </article>
+
+            <article class="card">
+              <h3>Разова консультація</h3>
+              <p>Допомога з конкретною темою, контрольною або домашньою роботою.</p>
+              <strong>400 ₴ / урок</strong>
+            </article>
+          </div>
+
+          <div class="calculator">
+            <h3>Математичний калькулятор</h3>
+            <p>Введіть вираз, наприклад: <code>2 + 2 * 5</code></p>
+            <form id="calculator-form">
+              <input
+                id="expression"
+                type="text"
+                value="2 + 2 * 5"
+                aria-label="Математичний вираз"
+                required>
+              <button type="submit">Обчислити</button>
+            </form>
+            <p id="result">Результат: 12</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Секція 4: контакти -->
+      <section id="contact">
+        <div class="container contact-content">
+          <div>
+            <h2>Записатися на урок</h2>
+            <p>Заповніть форму, і я зв’яжуся з вами найближчим часом.</p>
+            <p><strong>Телефон:</strong> +38 (099) 123-45-67</p>
+            <p><strong>Email:</strong> hello@mathlab.ua</p>
+          </div>
+
+          <form class="contact-form" id="contact-form">
+            <label for="name">Ваше ім’я</label>
+            <input id="name" type="text" required>
+
+            <label for="phone">Номер телефону</label>
+            <input id="phone" type="tel" required>
+
+            <label for="goal">Мета навчання</label>
+            <select id="goal" required>
+              <option value="">Оберіть варіант</option>
+              <option>Покращити оцінки</option>
+              <option>Підготуватися до НМТ</option>
+              <option>Розібрати складну тему</option>
+            </select>
+
+            <button class="button" type="submit">Надіслати</button>
+            <p id="message"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>© 2026 Ілля Буцький. Курсова робота, варіант 8.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="js/script.js"></script>
+  </body>
+</html>
